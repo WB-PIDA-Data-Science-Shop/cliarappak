@@ -12,3 +12,5 @@
 ^\.vscode$
 ^README\.Rmd$
 ^.Renviron$
+^\.Rprofile$
+^\.github$
